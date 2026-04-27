@@ -1,7 +1,7 @@
 // main.js - Noticias Tech & Ciencia (API Key directa)
 
     const API_KEY = "63b9afe76a3643d29f4bfe259df570a1";
-    REEMPLAZA ESTO CON TU CLAVE REAL
+    
 
 const newsContainer = document.getElementById('newsContainer');
 const downloadBtn = document.getElementById('downloadBtn');
